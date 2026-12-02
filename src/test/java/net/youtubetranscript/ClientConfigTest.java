@@ -37,7 +37,7 @@ class ClientConfigTest {
             assertEquals("GET", r.method);
             assertEquals("/v1/usage", r.path);
             assertEquals("Bearer ytt_test_key", r.header("Authorization"));
-            assertEquals("youtubetranscript-net-java/0.1.0", r.header("User-Agent"));
+            assertEquals("youtubetranscript-net-java/0.1.1", r.header("User-Agent"));
             assertEquals("application/json", r.header("Accept"));
             assertNull(r.header("Content-Type"));
             assertNull(r.header("Idempotency-Key"));

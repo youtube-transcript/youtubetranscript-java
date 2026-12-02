@@ -16,7 +16,7 @@ import java.util.Map;
  * Instances are thread-safe and meant to be shared.
  */
 public final class YouTubeTranscript {
-    public static final String VERSION = "0.1.0";
+    public static final String VERSION = "0.1.1";
     public static final String DEFAULT_BASE_URL = "https://api.youtubetranscript.net";
     static final String USER_AGENT = "youtubetranscript-net-java/" + VERSION;
 

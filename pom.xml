@@ -6,12 +6,12 @@
 
   <groupId>net.youtubetranscript</groupId>
   <artifactId>youtubetranscript-net</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <packaging>jar</packaging>
 
   <name>youtubetranscript-net</name>
   <description>Java SDK for the YouTubeTranscript.net API: YouTube transcripts, batches and library.</description>
-  <url>https://youtubetranscript.net/docs/api</url>
+  <url>https://youtubetranscript.net/api</url>
 
   <licenses>
     <license>
