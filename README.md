@@ -1,4 +1,4 @@
-# youtubetranscript-java
+# youtubetranscript-net (Java)
 
 Java SDK for the [YouTubeTranscript.net](https://youtubetranscript.net) API: get YouTube transcripts with timestamps, manage your transcript library and run batches.
 
@@ -12,7 +12,7 @@ Maven:
 ```xml
 <dependency>
   <groupId>net.youtubetranscript</groupId>
-  <artifactId>youtubetranscript-java</artifactId>
+  <artifactId>youtubetranscript-net</artifactId>
   <version>0.1.0</version>
 </dependency>
 ```
@@ -20,7 +20,7 @@ Maven:
 Gradle:
 
 ```groovy
-implementation 'net.youtubetranscript:youtubetranscript-java:0.1.0'
+implementation 'net.youtubetranscript:youtubetranscript-net:0.1.0'
 ```
 
 Create an API key at <https://youtubetranscript.net/account/api-keys>. Requests spend the same credits as the website.
@@ -169,7 +169,7 @@ A transcript job that fails server-side throws with the job's `error.code` (or `
 
 ```sh
 mvn -q test                      # unit tests against a local fake server, no network
-mvn -q package -DskipTests       # builds target/youtubetranscript-java-0.1.0.jar
+mvn -q package -DskipTests       # builds target/youtubetranscript-net-0.1.0.jar
 
 # End-to-end check against a real API (not part of `mvn test`):
 YTT_API_KEY=ytt_... YTT_BASE_URL=http://127.0.0.1:3461 java -cp target/classes examples/E2E.java
