@@ -8,7 +8,7 @@ public final class Credits extends JsonObject {
         super(raw);
     }
 
-    /** Credits from packs you bought. */
+    /** Credits from your subscription and packs. */
     public Long balance() {
         return getLong("balance");
     }
