@@ -23,7 +23,7 @@ Gradle:
 implementation 'net.youtubetranscript:youtubetranscript-net:0.1.1'
 ```
 
-Create an API key at <https://youtubetranscript.net/account/api-keys>. Requests spend the same credits as the website.
+Create an API key at <https://youtubetranscript.net/account/api-keys>. Requests spend the same credits as the website. Creating a key needs a [subscription or a credit pack](https://youtubetranscript.net/pricing).
 
 ## Quick start
 
